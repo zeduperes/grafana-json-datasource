@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "date-fns": "^2.16.1",
-    "jsonpath-plus": "^4.0.0",
+    "jsonpath-plus": "^10.3.0",
     "memory-cache": "^0.2.0"
   }
 }
